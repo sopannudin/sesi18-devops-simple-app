@@ -1,0 +1,10 @@
+{
+  "name": "sesi18-devops-simple-app",
+  "version": "1.0.0",
+  "description": "Tugas Sesi 18 DevOps - Aplikasi sederhana Node.js",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "author": "sopannudin"
+}
